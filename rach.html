@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Rachelle ✨</title>
+   
+    <!-- Fixed Google Fonts connection links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reach.css">
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="amazing.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-btn">🔇</button>
+
+    <!-- Container for falling flowers -->
+    <div id="flower-container"></div>
+
+    <!-- Step 1: Name Input Screen -->
+    <div class="card name-card" id="nameCard">
+        <h2>Welcome Box</h2>
+        <div class="divider"></div>
+        <p>lagay mo name mo na rachelle mwehehehe :</p>
+        <input type="text" id="nameInput" placeholder="Type your name here..." autocomplete="off">
+        <button id="enterBtn">Enter</button>
+    </div>
+
+    <!-- Step 2: Main Interactive Card (Initially Hidden) -->
+    <div class="card birthday-card hidden" id="birthdayCard">
+        <div class="sparkle-icon">✦</div>
+        <h2 id="greetingText">Happy Birthday!</h2>
+        
+        <!-- Interactive Candle Section -->
+        <div class="candle-container" id="candleSection">
+            <div class="candle">
+                <div class="flame" id="candleFlame"></div>
+                <div class="wick"></div>
+                <div class="wax"></div>
+            </div>
+            <p class="hint-text small-hint">Click the flame to blow out the candle</p>
+        </div>
+
+        <div class="divider"></div>
+        <p id="birthdayMessage" class="hidden-message">Wishing you a beautiful day filled with quiet moments, gentle laughter, and everything that brings you peace and joy hehehehehe</p>
+        
+        <!-- Interactive Scratch Card Box (Revealed after candle is blown) -->
+        <div class="scratch-container hidden" id="scratchSection">
+            <p class="hint-text">Scratch below for a special message for Rachelle daliiii dalii 🌸</p>
+            <div class="scratch-box">
+                <!-- Secret Sweet Message Hidden Underneath -->
+                <div class="secret-text" id="secretTextContainer">
+                    Rachelle hallowwyy happy happy birthday sayo eto regalo ko sayoo mabangis ba HAHAHAHAH i wish you a happy day and enjoy your special day po and sana wlang mangyare sayong masama mag ingat kappo lagiii okiee im always here for you through ups and downs poo and i will always gonna mention you in my prayers happy birthday racheleeeeee 🌸
+                </div>
+                <!-- Scratch Layer Canvas -->
+                <canvas id="scratchCanvas" width="320" height="150"></canvas>
+            </div>
+        </div>
+
+        <span class="hint-text" id="footerHint">sundan mon yun steps ahh nako</span>
+    </div>
+    
+    <script src="reach.js"></script>
+</body>
+</html>
